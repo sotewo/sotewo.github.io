@@ -176,7 +176,7 @@ button.generate-btn:hover {
 
 .arch-icon {
   height: 32px !important; 
-  width: auto;
+  width: 32px !important;
   object-fit: contain;
   border-radius: 0 !important;
 }
@@ -770,7 +770,7 @@ function generate() {
     stageSpan.innerHTML = `Stage:<br>
     <span class="glitch-name">${fixedEpName}</span><br>
     <span class="arch-wrapper" style="color: ${stageColor};">
-      <img src="assets/ozob/level${epChoice.level}.png" class="arch-icon" alt="Level ${epChoice.level}" onerror="this.style.display='none'">
+      <img src="assets/ozob/level${epChoice.level}.png" class="arch-icon level-icon" alt="Level ${epChoice.level}" onerror="this.style.display='none'">
       <span>${fixedOrigin}</span>
     </span>`;
     
